@@ -1,0 +1,70 @@
+{
+  "loading": "Loading",
+  "enter": "Enter",
+  "role": "Role",
+  "agency": "Agency",
+  "completed": "Completed",
+  "riconoscimenti": "Awards",
+  "close": "Close",
+  "close project": "Close this project",
+  "go to project": "Go to",
+  "intro": {
+    "p1": {
+      "l1": "WordPress, Video Editing & CyberSec",
+      "l2": "More than eight years of experience"
+    },
+    "p2": {
+      "l1": "Information gathering & Digital Products",
+      "l2": "Top‑notch services that exceed expectations"
+    },
+    "p3": {
+      "l1": "Creative technologist & info ninja"
+    },
+    "p4": {
+      "l1": "Hey, I'm Shaheer!"
+    },
+    "scroll_cta": {
+      "line1": "Scroll down",
+      "line2": "to know more about me"
+    }
+  },
+  "portfolio": {
+    "intro": [
+      "Over eight years of experience",
+      "in WordPress, video editing and cyber security",
+      "I turn information into impactful solutions.",
+      "Delivering premium templates, courses, subscriptions and more."
+    ],
+    "portfolio": [
+      "Services",
+      "High‑quality services tailored to your needs.<br /><br />",
+      "WordPress Dev<br/>Video Editing<br/>CyberSec"
+    ]
+  },
+  "about": {
+    "intro": [
+      "With over eight years of experience in tech, I specialise in WordPress development, video editing and cyber security.",
+      "Curiosity and a knack for information gathering drive every project I take on.",
+      "My passion led me to build a thriving digital products business.",
+      "I aim to deliver solutions that are tailored, valuable and high quality."
+    ],
+    "clan_title": ["Products", ""],
+    "clan": [
+      "I provide a wide range of digital products.",
+      "From premium Notion templates, courses, PDF guides and bundles.",
+      "To hard‑to‑get subscriptions like ChatGPT, Google Gemini, Grammarly, Quillbot and more.",
+      "All delivered with unbeatable quality at affordable prices."
+    ],
+    "method_title": "Extras",
+    "method": [
+      "Born and raised in Multan, Pakistan, I'm happily married and passionate about creative technology.",
+      "Whether building websites or editing videos, I love experimenting with new ideas and tools.",
+      "I explore the darker corners of the web to discover unique resources and techniques.",
+      "In my spare time I research and compile knowledge to transform ideas into reality."
+    ]
+  },
+  "contact": {
+    "intro": "Get in touch with me by writing to",
+    "social_intro": "I'll try to be active on social media but the best way to contact me faster is WhatsApp"
+  }
+}
